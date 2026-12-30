@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fffefb">
+<title>Quạt trần 2027 · Lam Anh</title>
+<meta name="description" content="Xem giá và so sánh quạt trần cánh thẳng, quạt cụp xòe và quạt ốp trần Lam Anh. Chọn theo kích thước, chất liệu cánh, màu sắc và mức giá.">
+<meta property="og:title" content="Quạt trần Lam Anh · Bộ sưu tập 2027">
+<meta property="og:image" content="https://dubai-2020.github.io/quat-tran-2027/quat-tran.webp">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' blob:; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="bieu-tuong.svg">
+<link rel="preload" href="quat-tran.webp" as="image" fetchpriority="high">
+<link rel="preload" href="san-pham.json" as="fetch" crossorigin>
+<link rel="preload" href="anh.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="chung.js"></script><script defer src="khach.js"></script>
+</head>
+<body class="shop">
+<header><div class="wrap topbar">
+<a class="brand" href="./"><img src="bieu-tuong.svg" width="43" height="43" alt="">Lam Anh</a>
+<div class="lookup"><label class="search"><i data-ico="search"></i><input id="search" aria-label="Tìm quạt" type="search" placeholder="Tìm mã quạt, màu, sải cánh…" autocomplete="off"></label><button class="outline" id="filters" aria-haspopup="dialog"><i data-ico="filter"></i>Bộ lọc<b id="applied" hidden></b></button></div>
+<div class="right"><button id="like" aria-label="Yêu thích" class="like" aria-pressed="false"><i data-ico="heart"></i><span>Yêu thích</span><b id="saved" hidden></b></button><button class="dark" id="bag"><i data-ico="bag"></i>Đã chọn<b id="count">0</b></button></div>
+</div></header>
+<main class="wrap">
+<section class="banner" id="banner"><div><p><span></span>Bộ sưu tập 2027</p><h1>Quạt trần Lam Anh</h1><button id="explore">Khám phá ngay<i data-ico="down"></i></button></div></section>
+<nav id="types" aria-label="Danh mục quạt"></nav>
+<section id="store">
+<div class="toolsRow">
+<div class="desktopFilters" id="selects"></div>
+<div class="resultCount" aria-live="polite" id="total"></div>
+<div class="actions">
+<label class="sort"><i data-ico="sort"></i><span id="orderLabel">Nổi bật</span><i data-ico="chevron"></i><select id="order" aria-label="Sắp xếp quạt"><option>Nổi bật</option><option>Giá tăng dần</option><option>Giá giảm dần</option><option>Mã A – Z</option><option>Mới cập nhật</option></select></label>
+<div class="layout"><button id="grid" aria-label="Dạng lưới" aria-pressed="true"><i data-ico="grid"></i></button><button id="list" aria-label="Dạng danh sách" aria-pressed="false"><i data-ico="list"></i></button></div>
+</div></div>
+<div class="chips" id="active" hidden></div>
+<div id="status" role="status">Đang tải quạt…</div>
+<div id="items" class="grid"></div><div id="next"></div>
+</section>
+<footer><a class="brand" href="./"><img loading="lazy" width="30" height="30" alt="" src="bieu-tuong.svg">Lam Anh</a><button id="toTop">Về đầu trang <i data-ico="up"></i></button></footer>
+</main>
+<dialog id="popup" aria-label="Thông tin quạt"></dialog><div id="toast" role="status" hidden></div>
+<noscript>Hãy bật JavaScript để xem quạt trần.</noscript>
+</body></html>
