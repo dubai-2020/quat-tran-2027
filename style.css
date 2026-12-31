@@ -351,3 +351,38 @@ tbody tr:first-child td{font-weight:600;color:var(--brown)}
  .identity .brand{font-size:clamp(17px,5.5vw,20px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.chat-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;min-height:44px;padding:0 16px;border-radius:30px;background:#0060df;color:white;font-weight:600;text-decoration:none;line-height:1.25}
+.chat-link svg{width:22px;height:22px}
+body>.chat-link{position:fixed;right:calc(22px + env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:6;border:2px solid white;box-shadow:0 3px 14px #12386638;min-height:50px;font-size:15px}
+body:has(dialog[open])>.chat-link{display:none}
+.chat-link:focus-visible{outline:3px solid #123e73}
+@media(hover:hover){.chat-link:hover{background:#004eb8}}
+.shop footer{padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+.detail .step{gap:18px;padding:9px 18px;justify-content:flex-start}
+.detail .step button{min-height:42px;white-space:nowrap}
+.detail .step .chat-link{margin-left:auto}
+.contacts{display:flex;align-items:stretch;gap:8px}
+.contacts .call{flex:1}
+.contacts .chat-link{border-radius:10px;padding:0 12px}
+.contacts .call b{display:none}
+@media(max-width:680px){
+ body>.chat-link{right:calc(10px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));width:52px;height:52px;padding:0}
+ body>.chat-link svg,body>.chat-link span span{display:none}
+ body>.chat-link>span{display:grid;place-content:center;position:relative;width:41px;height:34px;border-radius:50%;background:white;color:#005cdd;font:bold 16px Arial,sans-serif;letter-spacing:-.7px}
+ body>.chat-link>span:after{content:"";position:absolute;left:4px;bottom:-1px;border:4px solid transparent;border-left:8px solid white;transform:rotate(21deg)}
+ .shop footer{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+ .shop #toast{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+ .detail .step{padding:7px 12px;gap:12px}
+ .detail .step button{gap:3px}
+ .detail .step .chat-link{padding:0 12px;font-size:13px}
+}
+@media(max-width:420px){
+ .step .chat-link svg,.contacts .chat-link svg{display:none}
+ .contacts .call{font-size:14px;gap:5px}
+}
+@media(max-width:360px){
+ .step .chat-link span span{display:none}
+ .detail .step{gap:8px}
+ .detail .step button svg{width:16px}
+}
