@@ -143,11 +143,27 @@ dialog::backdrop{background:#20181089;backdrop-filter:blur(3px)}
 .grid .noimage{font-size:11px}
 @media(max-width:1023px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
-/* Lam Anh, catalogue */
+/* CEILINGFAN */
 :root{--nav:61px;--hdr:74px;--quiet:#656d69}
 body{-webkit-text-size-adjust:100%}
-.brand{color:#143f35}
+.brand{color:#143f35;letter-spacing:-.035em}
 .topbar{gap:22px}
+.identity,.call{display:flex;align-items:center}
+.identity{gap:21px}
+.call{color:#155949;text-decoration:none;gap:8px;white-space:nowrap;font-size:16px;font-weight:600;line-height:1.25}
+.call:hover span{text-decoration:underline;text-underline-offset:3px}
+header .call{padding-left:20px;min-height:40px;border-left:1px solid #d8e1db}
+header .call b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}
+dialog .call{justify-content:center;background:var(--tint);border-radius:10px;min-height:43px;padding:7px 8px;font-size:15px}
+dialog .call b{font-weight:400;margin-right:4px}
+dialog .call svg{width:17px}
+@media(max-width:1100px){
+ .identity{display:grid;align-items:center;justify-items:start;gap:0;position:relative;padding-left:49px}
+ .identity img{position:absolute;top:50%;left:0;transform:translateY(-50%)}
+ header .call{padding:0;border:0;gap:6px;font-size:15px;min-height:24px}
+ header .call b{display:none}
+ header .call svg{width:15px;height:15px}
+}
 .lookup{flex:1;min-width:0;max-width:540px;display:flex;gap:9px}
 .lookup .search{background:#f3f3ee;min-width:0}
 #filters{display:none}
@@ -241,6 +257,7 @@ tbody tr:first-child td{font-weight:600;color:var(--brown)}
 }
 @media(max-width:900px){
  :root{--hdr:68px;--nav:55px}
+ .identity{padding-left:40px}
  .brand{font-size:27px}.brand img{width:34px}
  .like span,.desktopFilters{display:none}.resultCount{margin-left:0}.toolsRow{justify-content:space-between}
  .like{position:relative}.like b{position:absolute;top:-7px;right:-7px;min-width:15px;padding:0 3px;font-size:9px;line-height:15px}
@@ -255,11 +272,15 @@ tbody tr:first-child td{font-weight:600;color:var(--brown)}
  .banner h1{font-size:36px}.banner p{font-size:10px}
 }
 @media(max-width:680px){
- :root{--hdr:102px;--nav:46px}
+ :root{--hdr:112px;--nav:46px}
+ .identity{padding-left:38px;grid-template-rows:24px 24px}
+ .identity .brand{font-size:clamp(18px,5.6vw,24px)}
+ header .call{font-size:clamp(12px,3.5vw,14px);gap:4px}
+ header .call svg{width:13px;height:13px}
  .wrap{width:calc(100% - 24px)}
  .topbar{display:grid;padding:8px 0 9px;gap:7px;grid-template-columns:1fr auto;height:auto}
  .lookup{grid-row:2;grid-column:1/-1;max-width:none;gap:7px}
- .brand{font-size:25px;gap:5px}.brand img{width:33px;height:37px}
+ .brand{font-size:clamp(18px,5.6vw,25px);gap:5px}.brand img{width:33px;height:37px}
  .right{gap:13px}.right .dark{padding:6px 10px;gap:5px;min-height:36px;font-size:12px}.right .dark svg{width:17px}
  .lookup .search svg,#filters svg{width:17px}
  #filters{font-size:12px;padding:0 11px}
@@ -326,6 +347,7 @@ tbody tr:first-child td{font-weight:600;color:var(--brown)}
  .grid .caption .price{font-size:9.75px}
  .shop .banner{background-position:49% center}
  .banner p span{display:none}
- .brand{font-size:23px}
+ .identity{padding-left:32px}.identity img{width:28px}
+ .identity .brand{font-size:clamp(17px,5.5vw,20px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
